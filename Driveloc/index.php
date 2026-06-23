@@ -39,6 +39,7 @@ session_start();
             <li class="nav-item"><a class="nav-link" href="connexions.php">Connexion</a></li>
         <?php endif; ?>
 
+        ça marche pas c'est nul ! C'était mieux chez Théo !
       </ul>
     </div>
   </div>
